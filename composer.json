@@ -1,0 +1,31 @@
+{
+    "name": "rodrifarias/benchmark-orm-pdo",
+    "version": "0.1.0",
+    "type": "project",
+    "keywords": [
+        "orm",
+        "pdo",
+        "benchmark"
+    ],
+    "description": "Projeto de comparação entre ORMs e PDO",
+    "require": {
+        "php": ">=8.4",
+        "illuminate/database": "^12.48",
+        "doctrine/orm": "^3.6",
+        "symfony/cache": "^8.0",
+        "symfony/var-exporter": "7.4",
+        "symfony/console": "^8.0"
+    },
+    "suggest": {
+        "ext-pdo": "Required to use PDO",
+        "ext-sqlite3": "Required to use SQLite"
+    },
+    "autoload": {
+        "psr-4": {
+            "Rodrifarias\\BenchmarkOrmPdo\\": "src/"
+        }
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.24"
+    }
+}
